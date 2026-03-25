@@ -97,7 +97,7 @@ agent show bar chart of sex
 
 ### Navigation
 
-![Navigation](screenshots/Navigation.png.png)
+![Navigation](screenshots/Navigation.png)
 
 ### Questions
 
